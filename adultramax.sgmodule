@@ -4,7 +4,7 @@
 #!icon=https://raw.githubusercontent.com/deezertidal/private/main/icons/startingad.png
 #!category=Advertising
 # 由 Loon 插件转换：https://yfamilys.com/plugin/adultramax.plugin
-# 转换时间 2026-12-28；response.json.jq/delete/replace 规则由通用脚本 loon-jq.js 执行
+# 转换时间 2027-01-02（上游 202701）；response.json.jq/delete/replace 规则由通用脚本 loon-jq.js 执行
 
 [Rule]
 DOMAIN-SUFFIX,zzpush.58.com,REJECT
